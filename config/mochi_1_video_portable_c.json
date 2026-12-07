@@ -1,0 +1,7 @@
+{
+  "package": "mochi-1-video-portable-config",
+  "target": "Mochi 1 Video",
+  "version": "v3.8.4",
+  "arch": "x86_64",
+  "salt": "859f34"
+}
